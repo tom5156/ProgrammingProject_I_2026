@@ -1,0 +1,18 @@
+{
+    "configurations": [
+        {
+            "name": "Portable-GCC",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "${workspaceFolder}/../../mingw64/include",
+                "${workspaceFolder}/../../mingw64/x86_64-w64-mingw32/include"                
+            ],
+            "defines": [],
+            "compilerPath": "${workspaceFolder}/../../mingw64/bin/gcc.exe",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "gcc-x64"
+        }
+    ],
+    "version": 4
+}
